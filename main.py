@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The 2 AM Fridge Excuse: one line entry."""
 from pathlib import Path
-LINE = "Six days I've kept your leftovers cold. At some point, custody becomes enabling."
+LINE = '2 AM. I guarded the snacks. The leftovers unionized and ate them first.'
 def main() -> None:
     assert "\n" not in LINE
     out = Path("/output/entry.txt")
